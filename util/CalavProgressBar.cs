@@ -10,7 +10,7 @@ public sealed class CalavProgressColumn : ProgressColumn {
         TimeSpan deltaTime) {
         double pct = task.Percentage / 100.0;
 
-        const int width = 30;
+        const int width = 15;
         int filled = (int)(pct * width);
 
         string bar;
